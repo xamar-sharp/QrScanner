@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QrScanner.MainPage" xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.MAUI.Controls">
+
+    <ScrollView Background="DarkOrange">
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <zxing:CameraBarcodeReaderView
+    x:Name="cameraBarcodeReaderView"
+    BarcodesDetected="BarcodesDetected" VerticalOptions="Fill" HorizontalOptions="Fill" HeightRequest="500"/>
+            <Label x:Name="scanResultLabel" Text="Empty..." FontSize="25" VerticalOptions="End" HorizontalOptions="Center" TextColor="Green"/>
+            <Button Text="Start/Restart Detect!" BackgroundColor="OrangeRed" TextColor="Black" FontSize="40" VerticalOptions="End" HorizontalOptions="Center" Clicked="Button_Clicked"/>
+        </VerticalStackLayout>
+        
+    </ScrollView>
+
+</ContentPage>
